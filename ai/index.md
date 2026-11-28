@@ -64,7 +64,7 @@ Eventually, the community came to the realization that it's just a video game an
 
 So...AI. AI is a means to an end: you give it a goal, and it will relentlessly attempt to accomplish that goal.
 
-This is rather at odds with the idea of a hobby project, where *the goal isn't the point*. The "goal" is just an arbitrary objective to give us something to strive for; the *actual* goal is the striving itself. We're not looking for means to an end; we're looking for ends for our means. So, an ends-machine such as AI is rather antithetical to our purpose, and thus, most of us in retro gaming communities prefer not to use it.
+This is rather at odds with the idea of a hobby project, where *the goal isn't the point*. The "goal" is just an arbitrary objective to give us something to strive for; the *actual* goal is the striving itself. We're not looking for means to an end; we're looking for ends for our means. So, an ends-machine such as AI is rather antithetical to our purpose, and thus, most people I come across in retro gaming communities prefer not to use it.
 
 This should be rather obvious if you look at our relationship with software development. Most of the world has long moved on from the days of writing code in assembly, counting cycles and bytes to make your program fit and doing hours of meticulous work just to implement something simple. Yet, we still do this. We could make a game a lot faster if we used Unity or Godot or Unreal Engine or whatever, but making a game as fast as possible is not the point.
 
