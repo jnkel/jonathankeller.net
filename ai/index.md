@@ -70,7 +70,7 @@ This should be rather obvious if you look at our relationship with software deve
 
 I've met roughly two kinds of programmers in retro gaming communities:
 
-- Those who came from a non-technical background and want to write code as a hobby, but have no interest in the high complexity and fast pace of modern software development. They want a system where they can read the entire documentation in a weekend, and then spend years learning to build things with it.
+- Those who came from a non-technical background and want to write code as a hobby, but have no interest in the high complexity and fast pace of modern software development. They want a system where they can read the entire documentation in a weekend, and then spend years learning to build things with it. (I've met people who are *fantastic* assembly coders, but have never written a single line of code in a higher-level language).
 - Those who are software developers professionally, but for their hobby projects, they want a break from the high complexity and fast pace of modern software development. They want to do highly constrained work where the whole computer system can fit in their head and they have to spend hours focusing on the details, moving each byte through the CPU by hand, instead of always thinking in high-level architecture and frameworks.
 
 (I fall into the second category.)
