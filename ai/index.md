@@ -87,7 +87,7 @@ And most of the time, these are entirely new people to the community who aren't 
 
 Let's suppose that we take the AI-boosters' advice, abandon our old workflows, and have AI generate content to our hearts' content.
 
-At first, we'll see an explosion in new ports, games, ROMhacks, tools, and knowledge as all of the tedium and toil has been automated away. Peoples' imagination will be the only limit. The enthusiasts will love this, more content than they've ever seen before! And if you want to get into the hobby, you can just ask all your questions to ChatGPT -- no need to interact with people who might take a while to respond or snap back at you when you treat them poorly.
+At first, we'll see an explosion in new ports, games, ROMhacks, tools, and knowledge as all of the tedium and toil has been automated away. Imagination will be the only limit. The enthusiasts will love this, more content than they've ever seen before! And if you want to get into the hobby, you can just ask all your questions to ChatGPT -- no need to interact with people who might take a while to respond or snap back at you when you treat them poorly.
 
 But we'll have turned a community-driven creative hobby into a consumeristic pay-to-play. We're optimizing for people who want to play a game for an afternoon or work on a project for a weekend, at the expense of those who want to devote years to a craft. And so, in a few years, those who formed the core of the community -- those who were here for the long term rather than short-term fun -- will be forced to find something else to do with their time, some other place that still welcomes long-term hobbyists. The old community will become a revolving door of short-term projects, and eventually just silos of people paying Sam and Dario for entertainment rather than an authentic community space.
 
@@ -122,10 +122,12 @@ In particular, I know there are many who don't agree with me that the community 
 
 ## Conclusion
 
-A lot has changed in the software world over the past few years. In many ways, it feels like the invention of the automobile: getting from point A to point B is much faster and more individual than ever before, and we are paving over what things used to look like to adapt to this new technology -- but at great costs to the natural environment and to the society we've built within it.
+A lot has changed in the software world over the past few years. In many ways, it feels like the invention of the automobile: getting from point A to point B is much faster and more individual than ever before, and adapting to this new technology requires paving over what used to be -- at great costs to the natural environment and to the society we've built within it.
 
-But as we urbanized, we recognized that people still like spending time outside, and so we built national parks. During the week, sure, go sit in traffic on the freeway on your way to optimize shareholder value; but on the weekend, we have the opportunity to take a break from it all by hiking and camping in the wilderness, without listening to people complaining about how much faster it would be to get to the other end of the hiking trail if only they bulldozed it and built a freeway -- just think about how many more people would see the pretty waterfall if they didn't even have to get out of their car!
+But as we urbanized, we recognized that people still like spending time outside, and so we built national parks. During the week, sure, go sit in traffic on the freeway on your way to optimize shareholder value; but on the weekend, take a break from it all by hiking and camping in the wilderness, without listening to people complaining about how much faster it would be to get to the other end of the hiking trail if only they bulldozed it and built a freeway (just think about how many more people would see the pretty waterfall if they didn't even have to get out of their car!)
 
 In the same way, sure, go ahead and adapt to the ways AI is changing society, but let's at least recognize that some of us like to take a break from it in their time off. Let's set this hobby aside as a national park for people who like to enjoy the wonder and beauty of computing instead of trying to get it over with as fast as possible.
+
+---
 
 Why doesn't your AI go cure cancer instead? Let us keep our silly games.
