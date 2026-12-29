@@ -1,5 +1,7 @@
 # AI and Retro Gaming
 
+**November 27, 2026**
+
 *TL;DR: [Please Use AI](https://shawnsmucker.substack.com/p/please-use-ai) (if you want to suck all the fun out of a fun hobby and make retro gaming communities a worse place for everyone).*
 
 ## Disclaimers
